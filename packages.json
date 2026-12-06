@@ -22,5 +22,9 @@
     {   
         "package": "rbcpd",
         "url": "https://github.com/BIMSBbioinfo/rbcpd"
+    },
+    {   
+        "package": "RSTalign",
+        "url": "https://github.com/BIMSBbioinfo/RSTalign"
     }
 ]
