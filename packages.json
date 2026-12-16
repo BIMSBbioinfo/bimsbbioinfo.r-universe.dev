@@ -26,5 +26,9 @@
     {   
         "package": "RSTalign",
         "url": "https://github.com/BIMSBbioinfo/RSTalign"
+    },
+    {   
+        "package": "Rcppz5",
+        "url": "https://github.com/BIMSBbioinfo/Rcppz5"
     }
 ]
