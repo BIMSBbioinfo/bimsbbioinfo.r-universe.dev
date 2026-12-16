@@ -30,5 +30,9 @@
     {   
         "package": "Rcppz5",
         "url": "https://github.com/BIMSBbioinfo/Rcppz5"
+    },
+    {   
+        "package": "BPCellsZarr",
+        "url": "https://github.com/BIMSBbioinfo/BPCellsZarr"
     }
 ]
